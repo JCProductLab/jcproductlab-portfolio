@@ -546,7 +546,12 @@
 
     /* Valor numérico — hereda toda la tipografía de .cs-headline
        (Plus Jakarta Sans, weight 500, line-height 1.1, color blanco).
-       Esta clase BEM queda como marker de hook para gates futuros. */
+       white-space:nowrap evita que "< 5%" se parta en el espacio entre
+       el signo y el número (único valor con espacio interno; "90.8%" y
+       "65%" no lo necesitan porque no tienen dónde partirse). */
+    .cs-razonamiento__metric-value {
+        white-space: nowrap;
+    }
 
     /* CAPA MÓVIL (riel) — contenedor de descriptores derechos.
        Cubre el viewport para que sus hijos se posicionen respecto a él.

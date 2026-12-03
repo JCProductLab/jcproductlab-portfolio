@@ -568,6 +568,14 @@
         color: var(--color-secondary);
     }
 
+    /* Phone only (<700px): baja el mínimo de .cs-body-xxl de 1.5rem (24px)
+       a 1.25rem (20px), sin tocar el clamp heredado en tablet (>=700px). */
+    @media (max-width: 699.98px) {
+        .cs-decision-mc__text {
+            font-size: clamp(1.25rem, 2.5vw, 2rem);
+        }
+    }
+
     /* --- El razonamiento: métrica + descriptor intercalados ---
        En desktop metric N (capa __fixed) y descriptor N (capa __rail)
        se emparejan por scroll; en mobile se intercalan con
