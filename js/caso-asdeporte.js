@@ -83,7 +83,11 @@ if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
     const trackWidth = tracks[1].getBoundingClientRect().left - tracks[0].getBoundingClientRect().left;
     const tickerTween = gsap.to(ticker, {
         x: -trackWidth,
-        duration: 10,
+        // 12.1s (antes 10s): el headline nuevo es ~21% más ancho que el
+        // anterior (36.8em vs 30.4em en Sora Medium), así que la duración
+        // se escala en la misma proporción para conservar la velocidad
+        // en px/s del ticker original.
+        duration: 12.1,
         ease: 'none',
         repeat: -1,
         paused: true
@@ -333,7 +337,7 @@ if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
     const pathLengths = arrowPaths.map(p => p.getTotalLength());
 
     // Estado inicial
-    metricaNumber.textContent = '0%';
+    metricaNumber.textContent = '0.0%';
     gsap.set(metricaArrow, { opacity: 0 });
     gsap.set(metricaText, { opacity: 0 });
     gsap.set(arrowDecorations, { opacity: 0 });
@@ -350,7 +354,7 @@ if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
         gsap.set('.cs-metrica__kpi', { height: 'auto' });
 
         // Reset estado inicial
-        metricaNumber.textContent = '0%';
+        metricaNumber.textContent = '0.0%';
         gsap.set(arrowPaths, { strokeDashoffset: (i) => pathLengths[i] });
         gsap.set(metricaText, { opacity: 0 });
         gsap.set(metricaArrow, { opacity: 0 });
@@ -371,11 +375,11 @@ if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
                 // 2. Contador arranca al inicio del fade in (sin delay)
                 const counter = { value: 0 };
                 gsap.to(counter, {
-                    value: 25,
+                    value: 11.5,
                     duration: 0.8,
                     ease: 'power3.out',
                     onUpdate: () => {
-                        metricaNumber.textContent = Math.round(counter.value) + '%';
+                        metricaNumber.textContent = counter.value.toFixed(1) + '%';
                     },
                     onComplete: () => {
                         // 3. Flecha y texto arrancan simultáneamente
@@ -502,7 +506,7 @@ if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
         gsap.killTweensOf([...arrowPaths, metricaText, metricaNumber]);
         gsap.killTweensOf('.cs-metrica__word');
         gsap.killTweensOf(arrowDecorations);
-        metricaNumber.textContent = '0%';
+        metricaNumber.textContent = '0.0%';
         gsap.set(arrowPaths, { strokeDashoffset: (i) => pathLengths[i] });
         gsap.set(metricaText, { opacity: 0 });
         gsap.set(metricaArrow, { opacity: 0 });
