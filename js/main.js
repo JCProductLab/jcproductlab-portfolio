@@ -28,6 +28,7 @@ import { initModalMiRol } from './modal-rol-proceso.js';
 import { initModalProceso } from './modal-proceso.js';
 import { initModalQueAprendi } from './modal-que-aprendi.js';
 import { initScrollToTop } from './modules/scroll-to-top.js';
+import { initHashScroll } from './modules/hash-scroll.js';
 
 // Theme runs before DOMContentLoaded to avoid flash of wrong theme
 initTheme();
@@ -74,4 +75,6 @@ window.addEventListener('load', () => {
     initStickyReveal();
     initAboutSectionReveal();
     initCtaSectionReveal();
+    // Al final: necesita la altura definitiva del documento.
+    initHashScroll();
 });
