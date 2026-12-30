@@ -561,3 +561,32 @@
         padding: 40px;
     }
 }
+
+/* ============================================
+   MI ROL (AsDeporte) — Ilustraciones animadas
+   El SVG lo monta js/modal-mi-rol-ilustraciones.js. Colores fijos (no
+   var()) a propósito: el fondo y el trazo son parte del dibujo y no
+   deben cambiar con el tema claro.
+   ============================================ */
+.modal-proceso__image[data-ilustraciones] {
+    background-color: #0D0D0D;
+    height: auto;
+    aspect-ratio: 3 / 2;
+}
+
+.rol-ilustracion {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Tablet landscape: conserva 3:2 en vez de estirarse a todo el alto, para
+   que las manos sigan saliendo del borde del recuadro. */
+@media (min-width: 900px) and (max-width: 1199.98px) and (orientation: landscape),
+       (min-width: 900px) and (hover: none) and (orientation: landscape),
+       (min-width: 900px) and (pointer: coarse) and (orientation: landscape) {
+    .modal-proceso__image[data-ilustraciones] {
+        height: auto;
+        align-self: flex-start;
+    }
+}
