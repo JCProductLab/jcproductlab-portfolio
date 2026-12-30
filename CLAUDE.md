@@ -84,6 +84,12 @@ Sizes: `icon--xs/sm/md/lg/xl`. Colors: `icon--primary/secondary/accent/disabled`
 
 `hero-intro.js` wraps H1 words in `<span class="hero-word">` at init time, then adds `.hero-active` on `window.load` to trigger CSS entry animations. The word swapper (`negocio → producto → usuario → mañana`) starts after the CTA button's `transitionend` fires — this is the final step of the choreography and must not be disrupted.
 
+## Estado del proyecto
+
+Antes de empezar, lee `CHANGELOG.md` (últimos cambios y cómo revertirlos) y `TODO.md` (pendientes). Actualízalos cuando se publique un cambio o se cierre un pendiente.
+
+Los modales del caso AsDeporte tienen módulos propios (`js/modal-mi-rol-ilustrado.js`, `js/modal-proceso-tarjetas.js`) para no tocar `initStepModal()` en `js/modal-proceso.js`, que comparten los otros modales y casos. Conserva esa separación.
+
 ## Workflow Rules
 
 - **Never use Chrome DevTools / browser automation tools** (chrome-devtools, claude-in-chrome, etc.) on this project unless absolutely necessary. "Absolutely necessary" excludes anything the user can check themselves via Chrome's inspector — that's the default path. If a genuine need comes up, stop and explain to the user *why* it's needed and ask for confirmation before using it. Prefer instead: tell the user exactly what to open/click/inspect in DevTools themselves and what to report back.
