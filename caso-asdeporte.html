@@ -67,6 +67,7 @@
     <link rel="stylesheet" href="css/decisiones-responsive.css">
     <link rel="stylesheet" href="css/modal-rol-proceso.css">
     <link rel="stylesheet" href="css/modal-rol-proceso-responsive.css">
+    <link rel="stylesheet" href="css/modal-proceso-tarjetas.css">
     <link rel="stylesheet" href="css/resultado.css">
     <link rel="stylesheet" href="css/resultado-responsive.css">
     <link rel="stylesheet" href="css/scroll-nav.css">
@@ -1184,30 +1185,428 @@
             <div class="cs-label modal-rol-proceso__label">[ EL PROCESO ]</div>
             <div class="modal-proceso__grid">
                 <div class="modal-proceso__steps">
-                    <h2 class="cs-section-title modal-rol-proceso__title">Framework 3D: decisiones guiadas por evidencia y restricciones reales.</h2>
-                    <p class="modal-proceso__intro">Mi proceso no empieza en Figma; empieza en el diagnóstico. Antes de trazar una solución, necesito entender exactamente dónde se está rompiendo el negocio y por qué. A partir de ahí, diseño bajo dos restricciones simultáneas que la mayoría ignora: lo que el usuario necesita y lo que el equipo de ingeniería puede construir sin acumular deuda técnica. Mi trabajo nunca termina en el handoff, termina cuando los datos post-lanzamiento confirman o refutan mis hipótesis. En AsDeporte, este método se probó contra la realidad de 125,000 atletas activos.</p>
+                    <h2 class="cs-section-title modal-rol-proceso__title">Lo que la empresa pedía fue el punto de partida; lo que el atleta y el negocio necesitaban guió cada decisión.</h2>
+                    <p class="modal-proceso__intro">AsDeporte fue un proyecto de punta a punta: llegué con un brief y entregué el producto funcionando, medido y documentado al diseñador interno de la empresa. En medio hubo entrevistas con los responsables de siete áreas, quince sesiones con atletas antes de diseñar, dos rondas de pruebas antes de construir y un primer mes en producción comparado contra las metas acordadas al inicio. Dos condiciones marcaron todo el recorrido: los atletas ya no confiaban en pagar dentro de la app, y la base de resultados del sistema de cronometraje limitaba qué datos se podían mostrar.</p>
                     <div class="modal-proceso__steps-tabs">
-                        <div class="modal-proceso__step" data-step="0" data-description="La fase de descubrimiento no buscó referencias visuales, sino las fracturas donde la experiencia le costaba dinero al negocio.&#10;&#10;&lt;span class='cs-highlight'&gt;El disparador:&lt;/span&gt; La caída de conversión móvil por debajo del benchmark del 12.6% y la saturación en Zendesk, donde el equipo de soporte sugería abandonar la app y usar una laptop para concretar la compra.&#10;&#10;&lt;span class='cs-highlight'&gt;Evidencia sin intuición:&lt;/span&gt; Combiné la auditoría de embudos en GA4 con 15 entrevistas en profundidad a atletas y el análisis de reseñas en tiendas para entender la 'trampa del inventario'.&#10;&#10;&lt;span class='cs-highlight'&gt;Impacto:&lt;/span&gt; Descubrí que el problema no era estético. La app sufría una parálisis en el checkout por cobros dobles y desconfianza en el formulario, sumado al 'agujero negro' de navegación que representaba el calendario de puntos.">
+                        <div class="modal-proceso__step" data-step="0" role="button" tabindex="0">
                             <span class="modal-proceso__number">01</span>
                             <h3 class="modal-proceso__title">Discovery</h3>
                         </div>
                         <hr class="divider--horizontal">
-                        <div class="modal-proceso__step" data-step="1" data-description="La definición del alcance fue tan importante como el diseño mismo. El espacio de ideación se abrió a todas las disciplinas (ingeniería, marketing, C-Level), generando más ideas de las que el MVP podía absorber.&#10;&#10;&lt;span class='cs-highlight'&gt;Priorización implacable (MoSCoW):&lt;/span&gt; Apliqué la 'responsabilidad del No' para vetar funcionalidades de alto costo político como la red social 'Tribu' y las inscripciones grupales, concentrando el 100% de la capacidad técnica en el core transaccional.&#10;&#10;&lt;span class='cs-highlight'&gt;Arquitectura adaptada al legado:&lt;/span&gt; Ante la latencia del backend legacy (TYR), sustituí las consultas geolocalizadas complejas por un sistema de filtrado regional por estados. Esto redujo un 70% la carga del servidor sin sacrificar la velocidad de búsqueda.&#10;&#10;&lt;span class='cs-highlight'&gt;Sistema accesible:&lt;/span&gt; Construí un UI Kit con Design Tokens en Figma sincronizados con Storybook, corrigiendo el contraste del naranja institucional bajo estándar WCAG 2.1 AA.">
+                        <div class="modal-proceso__step" data-step="1" role="button" tabindex="0">
                             <span class="modal-proceso__number">02</span>
                             <h3 class="modal-proceso__title">Definition</h3>
                         </div>
                         <hr class="divider--horizontal">
-                        <div class="modal-proceso__step" data-step="2" data-description="El entregable se construyó pensando en el desarrollador que lo implementaría. La factibilidad técnica fue una variable de diseño desde el primer día y el monitoreo post-lanzamiento convirtió el comportamiento real en insumo accionable.&#10;&#10;&lt;span class='cs-highlight'&gt;Stress-Test y Re-Testing:&lt;/span&gt; Con un re-testing quirúrgico en prototipos de alta fidelidad, validamos el flujo de pago con un System Usability Scale (SUS) de 90.0/100 y un SEQ de 5.0/5 en pagos Oxxo Pay.&#10;&#10;&lt;span class='cs-highlight'&gt;Design QA y Handoff:&lt;/span&gt; Firmamos un Acta de Validación de Diseño para congelar el alcance y entregamos redlining directo para maquetación por tokens.&#10;&#10;&lt;span class='cs-highlight'&gt;Hotfix en producción:&lt;/span&gt; Al detectar mediante la triangulación de Mixpanel y Hotjar una caída del 25% en checkout en Android, aislé una fricción en la integración con la API de pago y guié a ingeniería para lanzar un hotfix en menos de 48 horas, recuperando la tasa de conversión hasta el 11.5% final.">
+                        <div class="modal-proceso__step" data-step="2" role="button" tabindex="0">
                             <span class="modal-proceso__number">03</span>
-                            <h3 class="modal-proceso__title">Delivery</h3>
+                            <h3 class="modal-proceso__title">Validation</h3>
+                        </div>
+                        <hr class="divider--horizontal">
+                        <div class="modal-proceso__step" data-step="3" role="button" tabindex="0">
+                            <span class="modal-proceso__number">04</span>
+                            <h3 class="modal-proceso__title">Impact</h3>
                         </div>
                     </div>
                 </div>
                 <div class="modal-proceso__detail">
-                    <div class="modal-proceso__image">
-                        <img loading="lazy" src="https://picsum.photos/800/400" alt="Placeholder imagen El Proceso">
+                    <div class="modal-proceso__image" data-carrusel="asdeporte">
+                        <!-- Aquí js/modal-proceso-carrusel-montaje.js monta el carrusel 3D al abrir el modal -->
                     </div>
-                    <div class="modal-proceso__description"></div>
+                    <div class="modal-proceso__description" data-tarjetas>
+                        <!-- Fase 1: Discovery -->
+                        <section class="proceso-fase" aria-label="Discovery">
+                            <div class="proceso-fase__pista">
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">El objetivo de negocio</h4>
+                                    <p class="proceso-tarjeta__frase">El liderazgo ya no podía depender solo de los eventos.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Siete áreas entrevistadas, con un guion para cada una.</li>
+                                        <li>Once áreas firmaron una misma declaración de propósito.</li>
+                                        <li>Ningún competidor guardaba el historial del atleta.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-1-1" aria-label="Leer completo: El objetivo de negocio">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">El problema</h4>
+                                    <p class="proceso-tarjeta__frase">Los dos flujos que producen el ingreso estaban expulsando al atleta.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>La caída más grande, en el paso del pago.</li>
+                                        <li>SUS de 42, contra un umbral de 50.</li>
+                                        <li>Las 4.5 a 4.8 estrellas premiaban los eventos, no la app.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-1-2" aria-label="Leer completo: El problema">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">Para quién se construye</h4>
+                                    <p class="proceso-tarjeta__frase">Una sola experiencia con la información en capas, no tres distintas.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Alex busca datos.</li>
+                                        <li>Laura busca certeza de que su pago se hizo.</li>
+                                        <li>Javier busca que le expliquen cómo inscribirse.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-1-3" aria-label="Leer completo: Para quién se construye">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">Las reglas del éxito</h4>
+                                    <p class="proceso-tarjeta__frase">Dos metas rectoras y una métrica para cada funcionalidad.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Conversión de inscripción: 9.2%.</li>
+                                        <li>Retención a 30 días: 30%.</li>
+                                        <li>Menos de 50 en SUS volvía urgente el rediseño.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-1-4" aria-label="Leer completo: Las reglas del éxito">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                            </div>
+                            <div class="proceso-fase__flechas">
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta anterior"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta siguiente"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                            </div>
+                        </section>
+                        <!-- Fase 2: Definition -->
+                        <section class="proceso-fase" aria-label="Definition" hidden>
+                            <div class="proceso-fase__pista">
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">La solución elegida</h4>
+                                    <p class="proceso-tarjeta__frase">Cuatro piezas, cada una con dueño, justificación técnica y métrica.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Lista con filtros siempre visibles, en lugar del calendario.</li>
+                                        <li>Inscripción en tres pasos.</li>
+                                        <li>Hub de Beneficios Plus y un diseño visual limpio.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-2-1" aria-label="Leer completo: La solución elegida">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">La estructura decidida</h4>
+                                    <p class="proceso-tarjeta__frase">Buscar algo nuevo y gestionar lo propio quedaron separados.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Cinco áreas y diez flujos críticos.</li>
+                                        <li>37 pantallas conectadas en un prototipo.</li>
+                                        <li>Las rutas de cinco clics quedaron en dos.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-2-2" aria-label="Leer completo: La estructura decidida">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">Un solo origen para cada valor</h4>
+                                    <p class="proceso-tarjeta__frase">Cambiar un token actualiza todas las pantallas.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Tokens definidos por función, no por valor.</li>
+                                        <li>Cada componente maestro, conectado a esos tokens.</li>
+                                        <li>Llegó al final de la fase: hubo que auditar y corregir.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-2-3" aria-label="Leer completo: Un solo origen para cada valor">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">Las piezas completas</h4>
+                                    <p class="proceso-tarjeta__frase">Quien construye el producto no tiene que adivinar nada.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Cinco estados por botón; el de carga evita cobros dobles.</li>
+                                        <li>Accesibilidad auditada contra WCAG 2.1 AA.</li>
+                                        <li>Un glosario para botones, errores y confirmaciones.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-2-4" aria-label="Leer completo: Las piezas completas">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                            </div>
+                            <div class="proceso-fase__flechas">
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta anterior"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta siguiente"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                            </div>
+                        </section>
+                        <!-- Fase 3: Validation -->
+                        <section class="proceso-fase" aria-label="Validation" hidden>
+                            <div class="proceso-fase__pista">
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">La confirmación de quien lo usará</h4>
+                                    <p class="proceso-tarjeta__frase">El producto funcionó para los tres perfiles.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>SUS de 88.3 a 90.0 entre las dos rondas.</li>
+                                        <li>Pago en Oxxo y tipo de terreno, resueltos.</li>
+                                        <li>El CURP quedó mitigado, no resuelto.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-3-1" aria-label="Leer completo: La confirmación de quien lo usará">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">Lo que se puede construir</h4>
+                                    <p class="proceso-tarjeta__frase">Lo que no se podía hacer se resolvió de otra forma.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Filtro por regiones y estados, en lugar de kilómetros.</li>
+                                        <li>La disciplina se conservó como innegociable.</li>
+                                        <li>Lo pendiente, documentado como deuda técnica.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-3-2" aria-label="Leer completo: Lo que se puede construir">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">El entendimiento compartido</h4>
+                                    <p class="proceso-tarjeta__frase">Diseño y desarrollo, con las mismas palabras.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Una sola versión aprobada para construir.</li>
+                                        <li>Cada especificación, enlazada a su ticket en Jira.</li>
+                                        <li>Dudas respondidas en media hora.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-3-3" aria-label="Leer completo: El entendimiento compartido">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">El producto igual al diseño</h4>
+                                    <p class="proceso-tarjeta__frase">Medidas, estados, flujos y accesibilidad, verificados en la app.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Revisión en iPhone y Samsung durante el desarrollo.</li>
+                                        <li>Pagos rechazados y conexión cortada, a propósito.</li>
+                                        <li>Texto ilegible sobre naranja (2.9:1), corregido.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-3-4" aria-label="Leer completo: El producto igual al diseño">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                            </div>
+                            <div class="proceso-fase__flechas">
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta anterior"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta siguiente"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                            </div>
+                        </section>
+                        <!-- Fase 4: Impact -->
+                        <section class="proceso-fase" aria-label="Impact" hidden>
+                            <div class="proceso-fase__pista">
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">El resultado medido</h4>
+                                    <p class="proceso-tarjeta__frase">El MVP resolvió la transacción, pero todavía no generaba hábito.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Conversión: 11.5%, contra una meta de 9.2%.</li>
+                                        <li>Retención a 30 días: 24%, contra 30%.</li>
+                                        <li>Errores de pago: 38% menos, contra una meta de 50%.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-4-1" aria-label="Leer completo: El resultado medido">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                                <article class="proceso-tarjeta">
+                                    <h4 class="proceso-tarjeta__titulo">El siguiente paso del producto</h4>
+                                    <p class="proceso-tarjeta__frase">Un backlog ordenado con evidencia, no por jerarquía.</p>
+                                    <ul class="proceso-tarjeta__puntos">
+                                        <li>Primera tarea: la carga de certificados médicos.</li>
+                                        <li>Pendiente principal: la retención.</li>
+                                        <li>Relevo al diseñador interno, con diez días de soporte.</li>
+                                    </ul>
+                                    <button type="button" class="body-link proceso-tarjeta__leer" aria-controls="lectura-4-2" aria-label="Leer completo: El siguiente paso del producto">Leer completo <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                                </article>
+                            </div>
+                            <div class="proceso-fase__flechas">
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta anterior"><i class="ph ph-arrow-left" aria-hidden="true"></i></button>
+                                <button type="button" class="btn-icon proceso-fase__flecha" aria-label="Tarjeta siguiente"><i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                            </div>
+                        </section>
+                        <!-- Textos completos -->
+                        <article class="proceso-lectura" id="lectura-1-1" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Discovery</button>
+                                <span class="small-paragraph proceso-lectura__posicion">1 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">El objetivo de negocio</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Empecé por el brief, que decía qué quería la empresa y no de qué dependía conseguirlo. Mapeé a los stakeholders por poder de decisión e interés y entrevisté a los responsables de siete áreas, con un guion distinto para cada una.</p>
+                                <p>Al sintetizar clasifiqué los hallazgos por su impacto en el negocio y no por quién los decía, y con eso redacté una declaración de propósito que once áreas firmaron en el workshop de alineación.</p>
+                                <p>El objetivo era que AsDeporte no dejara de ser la empresa que manda en el deporte de resistencia en México. El análisis competitivo mostró de qué iba a depender: ninguna plataforma de la competencia le guardaba al atleta su historial, y AsDeporte tenía treinta años de resultados, así que el liderazgo ya no debía depender solo de sus eventos, sino de la plataforma.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-1-2"><span><small>Siguiente</small>El problema</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-1-2" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Discovery</button>
+                                <span class="small-paragraph proceso-lectura__posicion">2 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">El problema</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Las entrevistas con stakeholders dieron cuatro versiones del problema y ninguna señalaba dónde actuar. Hice un segundo barrido de datos, esta vez para saber qué preguntarle a los atletas.</p>
+                                <p>El embudo en Google Analytics y Firebase puso las fugas en buscar un evento y en inscribirse, los dos flujos de los que vive el negocio, con la caída más grande en el paso del pago. Los tickets de Zendesk dieron el tamaño: soporte ya tenía procedimientos manuales para rescatar a quien se trababa.</p>
+                                <p>Las reseñas en las tiendas de apps explicaron por qué dentro de la empresa no se veía así, porque la app tenía entre 4.5 y 4.8 estrellas y esas calificaciones premiaban los eventos físicos, no la herramienta. Las negativas repetían que antes era más fácil buscar, así que fui a ver qué había cambiado: un calendario de puntos había sustituido la vista de tarjetas.</p>
+                                <p>Diseñé las sesiones con atletas para comprobarlo, no para preguntar. Una tarea pedía encontrar un evento dando solo el lugar y el deporte, y terminaban picando mes por mes a ciegas; en el pago, alguien lo intentó tres veces frente a la misma pantalla estática y terminó la compra en la computadora de una amiga. El SUS cerró en 42, contra el umbral de 50 que había fijado antes de empezar.</p>
+                                <p>Escribí cada hallazgo con la misma estructura, quién lo sufre, qué necesita y por qué, para que se pudiera discutir pieza por pieza. El problema era que los dos flujos que producen todo el ingreso, encontrar un evento y pagarlo, estaban expulsando al atleta, y la reputación de treinta años de eventos lo estaba tapando.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-1-3"><span><small>Siguiente</small>Para quién se construye</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-1-3" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Discovery</button>
+                                <span class="small-paragraph proceso-lectura__posicion">3 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">Para quién se construye</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Decidí a quién buscar antes de hablar con nadie: atletas frecuentes y miembros de Plus, atletas que habían reportado fallas a soporte, y atletas con experiencia digital, disciplinas y niveles variados. Al reclutar el tercer perfil vi que filtrar por uso activo de la app dejaba fuera al principiante que la descarga, se frustra y la desinstala, así que lo busqué por otros canales.</p>
+                                <p>Diseñé ocho tareas para observar qué hacían y no qué opinaban, y con ellas hice quince sesiones con atletas hasta que dejaron de aparecer hallazgos nuevos. Los tres perfiles pedían cosas opuestas y ya las resolvían fuera de la app: un triatleta usaba AsDeporte solo para inscribirse porque no encontraba ni el archivo GPX de la ruta, una atleta terminó su pago en la computadora de una amiga y un principiante desinstaló la app.</p>
+                                <p>Definí a las personas por lo que necesitan y no por su edad: Alex busca datos, Laura busca certeza de que su pago se hizo y Javier busca que le expliquen cómo funciona inscribirse. Las validé con Producto, Soporte y Marketing, y después confirmé que seguían siendo los extremos correctos frente al análisis competitivo.</p>
+                                <p>Lo que obtuve fue que el producto no podía ser tres experiencias distintas, sino una sola con la información en capas: la ruta por defecto es la de Javier, simple y guiada, y la densidad que Alex necesita vive un nivel más abajo.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-1-4"><span><small>Siguiente</small>Las reglas del éxito</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-1-4" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Discovery</button>
+                                <span class="small-paragraph proceso-lectura__posicion">4 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">Las reglas del éxito</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Los primeros números salieron del workshop de alineación, antes de hablar con atletas, y los dejé escritos como hipótesis: entre ellos, un aumento del 15% en la conversión sin una cifra absoluta que lo anclara.</p>
+                                <p>Antes de las sesiones fijé cómo iba a leer el resultado: la escala SUS considera no aceptable cualquier interfaz que saque menos de 50, así que si la app actual quedaba ahí, rediseñarla dejaba de ser una opinión de diseño y pasaba a ser una urgencia de negocio. Lo fijé antes de medir para que nadie pudiera decir que la línea se puso a la medida del resultado.</p>
+                                <p>Las quince sesiones dieron las anclas para las metas de cada funcionalidad: más de la mitad de los atletas pidió filtros por disciplina sin que se lo preguntara, ningún miembro de Plus pudo nombrar un beneficio y el abandono en el pago venía del miedo a un cobro doble. El análisis competitivo dio el ancla externa, una conversión de referencia del 12.6% para eventos en vivo.</p>
+                                <p>Con eso armé un tablero donde cada funcionalidad indispensable quedó con un número propio, y cambié el 15% por un 9.2% negociado con Marketing y Finanzas, poco menos de tres cuartas partes del 12.6%, porque igualarlo de un salto con la deuda técnica de la plataforma era ingenuo. Dejé escrito qué cifras tenían ancla y cuáles, como la retención a 30 días, fueron negociadas.</p>
+                                <p>Las reglas del éxito quedaron en dos metas rectoras, una conversión de inscripción del 9.2% y una retención a 30 días del 30%, con una métrica debajo para cada funcionalidad.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-fase="1"><span><small>Siguiente fase</small>Definition</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-2-1" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Definition</button>
+                                <span class="small-paragraph proceso-lectura__posicion">1 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">La solución elegida</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Convoqué a seis áreas a idear, con Ingeniería y Soporte desde el primer minuto, para que quienes iban a construir y sostener el producto fueran coautores de la solución. Abrí con las personas, los journeys y los Problem Statements de la fase 1, y cada propuesta que solo cambiaba la estética la devolvía a una pregunta: cómo ayuda a que el atleta encuentre su evento en menos de tres clics.</p>
+                                <p>Con Crazy 8's, How Might We y SCAMPER salieron más de cincuenta bocetos, generados sin evaluar todavía si se podían programar. Al agruparlos por afinidad en Miro apareció que la vista de lista y los filtros no eran dos ideas sino una sola solución.</p>
+                                <p>Después entró la factibilidad: Ingeniería limitó el historial a los eventos de la nueva plataforma porque la base de resultados del sistema de cronometraje necesitaba limpieza, y Soporte mostró que la mayoría de los tickets llegaban minutos después de inscribirse, preguntando si el pago había pasado, así que la confirmación inmediata se volvió prioridad máxima. Eso chocaba con el pago en Oxxo, que se liquida horas después en la tienda; en lugar de quitarlo, separé dos estados, confirmación inmediata con tarjeta y lugar apartado con pago pendiente en Oxxo, para que el atleta siempre supiera en qué punto estaba su inscripción.</p>
+                                <p>Cada idea se votó defendiéndola desde el Problem Statement que resolvía. La solución elegida fueron cuatro piezas: una vista de lista con filtros siempre visibles en lugar del calendario, una inscripción en tres pasos, el Hub de Beneficios Plus y un diseño visual limpio, cada una con dueño, justificación técnica y una métrica.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-2-2"><span><small>Siguiente</small>La estructura decidida</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-2-2" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Definition</button>
+                                <span class="small-paragraph proceso-lectura__posicion">2 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">La estructura decidida</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Empecé por cómo ordena el atleta su experiencia: un evento próximo es una meta y uno pasado es un logro, y el perfil es identidad mientras las inscripciones son actividad, pero la app lo mezclaba todo en las mismas listas. Revisé los nombres contra el lenguaje de las entrevistas, y la sección se llamó "Eventos" porque "Carreras" dejaba fuera a triatletas y ciclistas. Un card sorting en Miro mostró que el atleta agrupa por etapa del evento, antes, durante y después, y no por deporte.</p>
+                                <p>De ahí salieron cinco áreas: Inicio, Eventos, Mi Perfil, Resultados y Soporte. La decisión central fue separar buscar algo nuevo de gestionar lo propio: quien entra un día antes de su evento no quiere el catálogo, quiere su código de acceso al evento, así que las inscripciones activas y Plus quedaron dentro de Mi Perfil.</p>
+                                <p>Con el diseñador de la web acordamos que ahí el atleta explora y en la app ejecuta, por eso limité la navegación de la app a cuatro opciones aunque hubo presión para sumar más. Antes de dibujar validé la estructura con negocio y con Ingeniería, que encontró que la conexión con wearables cambiaba el registro inicial, y lo corregimos en el mapa en minutos y no en semanas de código.</p>
+                                <p>Mapeé los flujos críticos con su inicio y su final, y casi todos terminaban en el perfil, donde el atleta comprueba lo que hizo. Por último convertí la estructura en 37 pantallas en escala de grises, conectadas en un prototipo que validé con Producto, Tecnología, Marketing, Soporte y Plus.</p>
+                                <p>La estructura quedó decidida en cinco áreas, con Eventos para buscar y Mi Perfil para gestionar, una navegación propia en la app, distinta de la web, y diez flujos críticos. Las rutas que antes tomaban cinco clics quedaron en dos.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-2-3"><span><small>Siguiente</small>Un solo origen para cada valor</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-2-3" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Definition</button>
+                                <span class="small-paragraph proceso-lectura__posicion">3 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">Un solo origen para cada valor</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Los valores visuales empezaron en el UI Kit, pero escritos a mano dentro de cada componente, así que cualquier cambio había que repetirlo pantalla por pantalla; cuando creció, fijé un espaciado en múltiplos de 8px y eliminé los componentes repetidos.</p>
+                                <p>La auditoría de accesibilidad cambió después valores que ya estaban aplicados en las 37 pantallas, como el texto sobre el naranja y la tipografía base. Lo ideal habría sido decidir los valores una sola vez al principio, y no pasó así: al construir el sistema de diseño encontré radios que oscilaban entre 8 y 12px, una variante de naranja por un error de selección manual y sombras sin lógica, y antes de estandarizar tuve que decidir cuál versión era la correcta en cada caso.</p>
+                                <p>Definí los tokens por función y no por valor: el naranja dejó de ser un código de color y pasó a ser el color principal de marca, así que si cambia el tono se ajusta en un solo lugar; los grises quedaron en cinco con uno reservado para no renumerar la escala, y la tipografía, el espaciado, los radios y las sombras se nombraron por su uso. Conecté cada componente maestro a esos tokens, con estilos globales que marcan cualquier valor fuera de la lista, y lo validé con Frontend, Producto y QA demostrando que cambiar un token actualizaba todas las pantallas.</p>
+                                <p>Un solo origen para cada valor quedó en un sistema de tokens al que están conectados todos los componentes. Llegó al final de la fase y no al principio, y el costo fue auditar y corregir lo que ya se había desviado.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-2-4"><span><small>Siguiente</small>Las piezas completas</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-2-4" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Definition</button>
+                                <span class="small-paragraph proceso-lectura__posicion">4 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">Las piezas completas</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Desde los wireframes resolví en las 37 pantallas qué se ve mientras carga, cuando no hay datos y cuando algo falla: una búsqueda sin resultados sugiere eventos parecidos y un pago rechazado ofrece reintentar o contactar a soporte.</p>
+                                <p>Después bajé al nivel de cada componente. Los botones quedaron con cinco estados, y el de carga bloquea el botón de pagar después del primer toque, que era lo que provocaba los cobros dobles; los campos tienen etiquetas siempre visibles y se validan mientras el atleta escribe. Escribí ese comportamiento en el Dev Mode de Figma, con la duración de cada transición y qué pasa mientras una solicitud está pendiente, porque lo que no se define, desarrollo termina inventándolo.</p>
+                                <p>Una prueba rápida con ocho atletas encontró fallas que no se ven en una revisión estática: tres no encontraron cómo cerrar la ventana de conexión del reloj y dos confundieron "Más información" con "Inscribirse".</p>
+                                <p>Audité todo contra WCAG 2.1 AA con WebAIM y Stark, pensando también en el uso real, al sol, en movimiento y con conexión lenta, y clasifiqué cada problema por severidad en un informe. Con ese informe pasé a oscuro el texto sobre el naranja, el verde y el rojo, subí la tipografía base a 16px, llevé las áreas táctiles a 44 por 44 píxeles y preparé la interfaz para quien navega con lector de pantalla.</p>
+                                <p>Un glosario resolvió las confusiones históricas, como Wallet o Mis Eventos frente a Historial, y con él reescribí cada botón, error, confirmación y estado vacío. Al final, estados, accesibilidad y texto quedaron dentro de cada componente del sistema y no de cada pantalla, validados con Frontend, Producto y QA.</p>
+                                <p>Las piezas quedaron completas: cada componente con todos sus estados, su texto definido y su accesibilidad resuelta, de modo que quien construye el producto no tiene que adivinar nada.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-fase="2"><span><small>Siguiente fase</small>Validation</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-3-1" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Validation</button>
+                                <span class="small-paragraph proceso-lectura__posicion">1 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">La confirmación de quien lo usará</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Prototipé en alta fidelidad porque la pregunta no era si el atleta entendía el flujo, sino si confiaba lo suficiente para pagar en una marca que ya le había fallado, y eso solo se mide con algo que se sienta real.</p>
+                                <p>Antes de reclutar fijé qué contaría como éxito, para decidir qué era suficientemente bueno cuando todavía no tenía resultados que defender: que el 80% encontrara un evento específico y que el 85% completara la inscripción hasta el pago. Cada tarea se calificó como completa, completa con ayuda o fallida, para que terminar con ayuda no contara igual que resolverla solo, y en el pago no se permitió ningún error crítico, porque ahí un fallo es dinero perdido.</p>
+                                <p>Recluté a los tres perfiles de la fase 1 pidiéndoles a Marketing y Soporte a quienes más se habían quejado, no a los atletas contentos. En quince sesiones, cinco por perfil, documenté con el mismo cuidado lo que funcionó y lo que no: un jubilado completó una inscripción solo y sin lentes, pero una principiante no pudo saber si el recorrido era plano o con subidas.</p>
+                                <p>Las grabaciones dieron 13 problemas, cada uno con su causa de fondo, y los números mostraron lo que el promedio escondía: el SUS global fue de 88.3, pero encontrar el tipo de terreno tuvo 0% de éxito y quienes dudaron del CURP tardaban 50% más.</p>
+                                <p>Prioricé por impacto, frecuencia y esfuerzo, y resolví lo crítico antes del lanzamiento: el CURP con una explicación y opcional donde Legal lo permitió, Oxxo con el mismo peso que las tarjetas y el terreno como campo fijo de cada evento. Al diseñar los filtros y el terreno descubrí que al modelo de datos de los eventos le faltaban esos atributos; no lo rehíce para el MVP y lo documenté como deuda técnica.</p>
+                                <p>Una segunda ronda, con metas fijadas antes y nueve atletas que nunca habían visto el prototipo, clasificó cada problema como resuelto, mitigado o no resuelto. Oxxo y el terreno quedaron resueltos. El CURP quedó mitigado: nadie volvió a preguntar para qué servía, pero algunos dijeron que seguía sintiéndose como mucho dato, y esa incomodidad cultural con un dato de identidad no la quita una interfaz.</p>
+                                <p>La confirmación de quien lo usará fue que el producto funcionaba para los tres perfiles, con un SUS que subió de 88.3 a 90.0, y que lo que falló se corrigió antes de construirlo; lo que no se resolvió del todo quedó escrito como tal.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-3-2"><span><small>Siguiente</small>Lo que se puede construir</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-3-2" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Validation</button>
+                                <span class="small-paragraph proceso-lectura__posicion">2 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">Lo que se puede construir</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>La factibilidad entró desde la ideación: con el líder técnico en la sesión, el historial se limitó a los eventos de la nueva plataforma porque la base de resultados del sistema de cronometraje necesitaba limpieza, y los filtros más finos se dejaron para después porque esos datos no existían estructurados.</p>
+                                <p>Revisé la estructura con Ingeniería pantalla por pantalla preguntando de dónde salía cada dato, y la conexión con wearables, que cambiaba el registro inicial, se corrigió en el mapa en minutos y no en semanas de código. En los wireframes, el líder de desarrollo detectó consultas demasiado pesadas para la base de resultados, así que simplificamos esa vista y ordenamos los campos de inscripción como los recibe el sistema de cronometraje.</p>
+                                <p>Después de las pruebas con atletas, los filtros de nicho y el terreno necesitaban atributos que el modelo de datos de los eventos no tenía; con Producto e Ingeniería decidimos no rehacerlo para el MVP y documentar la limitación como deuda técnica, porque diseñar un filtro que el backend no podía llenar era prometer algo que el producto no iba a cumplir. Antes de la aprobación ajusté con Ingeniería un par de transiciones y un estado de carga caro de construir, y el acta dejó por escrito lo que quedaba fuera.</p>
+                                <p>Ya en desarrollo, el filtro por radio de kilómetros disparó la latencia del buscador: mantenerlo retrasaba el lanzamiento unas tres semanas y quitar los filtros dejaba una lista plana, así que lo cambiamos por regiones y estados, porque un atleta busca eventos en su zona y no a una distancia exacta, y conservamos la disciplina como innegociable. Fue una corrección de rumbo y no el ideal validado, y así quedó documentado.</p>
+                                <p>Cuando el código no coincidía con el diseño, averiguaba con Frontend si era un descuido o una limitación real, y lo que no afectaba la usabilidad lo llevaba de vuelta al diseño.</p>
+                                <p>Lo que se puede construir quedó definido antes de escribir código y se ajustó mientras se construía: lo que no se podía hacer como estaba diseñado se resolvió de otra forma sin perder lo que el atleta necesitaba.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-3-3"><span><small>Siguiente</small>El entendimiento compartido</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-3-3" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Validation</button>
+                                <span class="small-paragraph proceso-lectura__posicion">3 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">El entendimiento compartido</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Primero, que diseño y desarrollo usaran las mismas palabras: nombré cada componente del sistema con una estructura que Frontend llevaba directo al código, para no empezar cada conversación aclarando de qué hablábamos. El acta de validación fijó la versión exacta del prototipo y los mockups aprobados, y antes de abrir el archivo a desarrollo dejé una página de producción solo con esas pantallas, con las exploraciones bloqueadas.</p>
+                                <p>Después traduje el diseño a valores construibles: espaciado en múltiplos de 8, unidades relativas para la tipografía para que el diseño se ajuste si el atleta agranda la letra, la rejilla de la app y el botón de inscribirse como una barra fija en la parte inferior de la pantalla. Documenté también lo que pasa cuando algo sale mal: sin conexión, con un error de pago, con un nombre de evento demasiado largo o con el permiso de ubicación negado.</p>
+                                <p>Enlacé cada especificación a su ticket en Jira y cerré con una sesión técnica con Frontend y QA, de la que QA sacó sus criterios de aceptación antes de que se escribiera código. Entregar el diseño no era lo mismo que transmitirlo, así que me quedé durante la construcción: canales por tipo de duda con respuesta en media hora, presencia en la planeación y las reuniones diarias del sprint, y ninguna historia arrancaba sin su diseño vinculado.</p>
+                                <p>Después de cada acuerdo técnico actualicé Figma para que la documentación siguiera diciendo la verdad, y cuando ingeniería me dijo que algunas notas eran demasiado densas para consultarse mientras programaban, las simplifiqué.</p>
+                                <p>El entendimiento compartido quedó en un mismo vocabulario entre diseño y código, una sola versión aprobada, los valores exactos para construir cada pantalla y cada caso que podía fallar, y dudas resueltas antes de escribir código o en el momento en que aparecían.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-3-4"><span><small>Siguiente</small>El producto igual al diseño</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-3-4" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Validation</button>
+                                <span class="small-paragraph proceso-lectura__posicion">4 de 4</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">El producto igual al diseño</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>La vara para comparar existía antes del código: QA sacó sus criterios de aceptación de la documentación de casos de borde, y cada componente traía sus estados y su accesibilidad descritos. Durante el desarrollo revisé la versión de pruebas en un iPhone y en un Samsung contra mis especificaciones, y encontré desviaciones mientras eran baratas de corregir, como espaciados fuera del sistema de 8px o un botón de pagar que no respondía al tocarlo.</p>
+                                <p>Con el líder técnico separé lo que bloqueaba la experiencia de lo que era pulido: un botón de pago invisible en pantallas pequeñas no podía llegar a producción, y un ajuste de dos píxeles sí podía esperar.</p>
+                                <p>Con el MVP completo hice una auditoría formal sobre la última versión estable. Al comparar la app con los mockups, la tarjeta de evento tenía un relleno de 12px donde iban 16 y 24, los títulos una negrita genérica en lugar del peso de Kanit y el texto secundario un gris escrito a mano en lugar del token. Reporté cada diferencia con el valor correcto. Recorrí los flujos críticos tratando de romperlos: pagos rechazados a propósito, conexión cortada a mitad de una inscripción y regresos entre pasos para comprobar que lo escrito no se perdía.</p>
+                                <p>La auditoría de accesibilidad encontró una regresión: en la confirmación de inscripción se había implementado texto blanco sobre el naranja, a 2.9:1, ilegible bajo el sol. La corregí sin tocar el color de marca, dejando el naranja como acento y el texto en un tono oscuro. Recorrí la app con VoiceOver y TalkBack, y con la letra de los teléfonos al máximo, para confirmar que nada se ocultara ni se encimara. Revisé cada corrección buscando que no hubiera roto otra pantalla.</p>
+                                <p>Cuando el sistema creció, una segunda revisión de los componentes ya en código encontró más diferencias y una crítica: el foco del lector de pantalla desaparecía en algunos selectores del registro.</p>
+                                <p>El producto igual al diseño quedó verificado en sus medidas, sus estados, sus flujos y su accesibilidad, con cada corrección comprobada.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-fase="3"><span><small>Siguiente fase</small>Impact</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-4-1" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Impact</button>
+                                <span class="small-paragraph proceso-lectura__posicion">1 de 2</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">El resultado medido</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>La vara existía desde la fase 1: conversión de inscripción del 9.2%, retención a 30 días del 30% y 50% menos errores de pago reportados, entre otras metas, con una ventana de evaluación de tres a seis meses.</p>
+                                <p>Antes del lanzamiento revisé con Ingeniería y QA que la medición fuera confiable: el mismo usuario reconocido entre teléfono y computadora, y una inscripción contada solo cuando la pasarela confirmaba el cobro, para no inflar la conversión. Los tableros compararon cada indicador contra su meta, con acceso directo al mapa de calor de cada caída y la regla de mostrar una caída tal cual, sin esconderla.</p>
+                                <p>La primera fuga fue un 25% de abandono al elegir categoría, concentrado en Android: el área activa era solo un botón pequeño y el teclado tapaba el de continuar. La más cara estuvo en el pago: Android perdía al 22% de los atletas contra 6% en iOS y web, los tickets llevaron a un fallo con las tarjetas de un mismo banco, y la corrección lo bajó a 7%.</p>
+                                <p>Con un mes de datos apareció un 16% más que se perdía al elegir categoría, y los tickets explicaron por qué: los atletas no entendían si inscribirse como Amateur, Elite o por edad, y temían equivocarse; una sospecha que semanas antes había descartado por falta de evidencia ahora sí la tenía.</p>
+                                <p>La síntesis del primer mes comparó todo contra sus metas. La conversión llegó al 11.5% contra 9.2%, con 125,000 usuarios activos, 20% más que la base histórica, y filtros usados en el 65% de las búsquedas, con un uso 42% mayor, por encima del 35% fijado. Pero la retención a 30 días quedó en 24%, seis puntos abajo, aunque al cerrar el mes pocos atletas llevaban ya 30 días en la app; los errores de pago bajaron 38%, por debajo del 50% acordado, y la adopción de wearables fue del 3% contra un objetivo del 10%.</p>
+                                <p>El resultado medido fue que el MVP resolvió la transacción, pero todavía no generaba hábito: el atleta ya se inscribía, pero no tenía motivos para volver, porque esos ganchos, como la sincronización completa con el reloj, se habían dejado fuera del MVP a propósito, y porque las fricciones que seguían abiertas hacían más difícil volver a inscribirse.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente" data-lectura="lectura-4-2"><span><small>Siguiente</small>El siguiente paso del producto</span> <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+                        </article>
+                        <article class="proceso-lectura" id="lectura-4-2" hidden>
+                            <div class="proceso-lectura__barra">
+                                <button type="button" class="body-link proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Impact</button>
+                                <span class="small-paragraph proceso-lectura__posicion">2 de 2</span>
+                            </div>
+                            <h4 class="proceso-lectura__titulo" tabindex="-1">El siguiente paso del producto</h4>
+                            <div class="proceso-lectura__texto">
+                                <p>Resumí cada hallazgo en una página con la métrica, la evidencia visual, la voz del atleta y la acción recomendada, para que las decisiones se tomaran con evidencia y no por jerarquía.</p>
+                                <p>El hallazgo de Plus me obligó a separar lo que el diseño puede resolver de lo que no: cerca del 60% de los miembros entraba al Hub una vez y no volvía, y además de un problema de visibilidad, varios dijeron que los beneficios no justificaban el esfuerzo de activarlos, algo que ningún cambio de interfaz iba a arreglar. Con la misma lógica separé las funciones que no se encontraban de las que no aportaban valor: las estadísticas comparativas se dejaron de impulsar porque el atleta ya tenía esos datos en su reloj.</p>
+                                <p>Para ordenar más de cincuenta pendientes usé alcance medido con datos, impacto según la severidad del feedback, confianza solo cuando el dato y la voz del atleta coincidían, y esfuerzo estimado por Ingeniería, filtrando lo que no movía la conversión ni la retención. Así la carga de certificados médicos, que fallaba en el 15% de los intentos, pasó al primer lugar, y la versión completa de Tribu, la red social que se había quedado fuera del MVP y que Marketing volvió a proponer, se pospuso otra vez: no pasaba ese filtro, y sus retos de pago agregaban cobros fuera de la inscripción.</p>
+                                <p>Lo que sí entró, en la segunda etapa de mejoras que siguió al MVP, fue una versión reducida con equipos y retos ligados a los eventos, el punto medio entre lo que Marketing pedía y lo que los datos podían sostener.</p>
+                                <p>Los demás pendientes siguieron caminos distintos. El CURP y el Wallet, mejoras de confianza de bajo esfuerzo, se resolvieron en paralelo, en los sprints de corrección que el equipo de la app reservaba para eso. La inscripción grupal entró en la segunda etapa como inscripción múltiple, una persona que inscribe también a otras, porque los seis líderes de clubes que entrevisté no necesitaban una cuenta de grupo, sino inscribir ellos mismos a sus compañeros.</p>
+                                <p>Los filtros de nicho, que dependían de que los organizadores llenaran los datos de sus eventos, y los wearables, que requerían que Garmin y Strava aprobaran el acceso a sus APIs, se quedaron en el backlog que heredó el diseñador interno. Y la información incompleta de los organizadores quedó como riesgo abierto, porque no dependía del diseño.</p>
+                                <p>Al cerrar el primer mes presenté el backlog a los stakeholders como el plan para cerrar los seis puntos de retención: la retención quedó como el pendiente principal y los certificados médicos como la primera tarea.</p>
+                                <p>Como el proyecto era una consultoría, al terminar esa segunda etapa preparé el relevo al diseñador interno con un documento que explicaba el porqué de cada decisión, una sesión con su manager presente para respaldar las prioridades, diez días de soporte guiándolo a resolver por su cuenta y todos los archivos transferidos a AsDeporte.</p>
+                                <p>El siguiente paso del producto quedó en un backlog que decía qué corregir, qué ampliar, qué investigar antes de diseñar y qué dejar de impulsar; ejecutarlo era decisión de AsDeporte, pero salió sabiendo en qué podía invertir el siguiente esfuerzo y con un diseñador interno preparado para seguir sin mí.</p>
+                            </div>
+                            <button type="button" class="body-link proceso-lectura__siguiente proceso-lectura__volver"><i class="ph ph-arrow-left" aria-hidden="true"></i> Volver a Impact</button>
+                        </article>
+                    </div>
                 </div>
             </div>
             <!-- Pista de scroll (mobile/tablet) — degradado + chevron animado,

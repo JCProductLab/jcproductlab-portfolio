@@ -26,6 +26,7 @@ import { initAboutSectionReveal } from './modules/animations/about-section-revea
 import { initCtaSectionReveal, initStickyReveal } from './modules/animations/cta-section-reveal.js';
 import { initModalMiRol } from './modal-rol-proceso.js';
 import { initModalProceso } from './modal-proceso.js';
+import { initCarruselProceso } from './modal-proceso-carrusel-montaje.js';
 import { initModalQueAprendi } from './modal-que-aprendi.js';
 import { initScrollToTop } from './modules/scroll-to-top.js';
 import { initHashScroll } from './modules/hash-scroll.js';
@@ -41,6 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initMagnetic();
     initModalMiRol();
     initModalProceso();
+    initCarruselProceso();
     initModalQueAprendi();
     // A diferencia de caso-asdeporte.html (mobile/tablet únicamente, ver
     // scroll-to-top.js): index.html no tiene section-nav ni ningún atajo
