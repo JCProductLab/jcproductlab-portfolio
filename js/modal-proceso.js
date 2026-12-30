@@ -13,6 +13,7 @@
 // ============================================
 
 import { initModalScrollHint } from './modal-scroll-hint.js';
+import { initModalProcesoTarjetas } from './modal-proceso-tarjetas.js';
 
 const MQ_DESKTOP = '(min-width: 1200px) and (hover: hover) and (pointer: fine)';
 const MQ_TABLET_LANDSCAPE = '(min-width: 900px) and (orientation: landscape)';
@@ -223,5 +224,10 @@ export function initModalProceso() {
     const modal = document.getElementById('modalProceso');
     const triggerBtns = document.querySelectorAll('.cs-contexto__actions .btn--secondary');
     const triggerBtn = triggerBtns[triggerBtns.length - 1];
+    // AsDeporte: tarjetas por fase, con su propio módulo.
+    if (modal?.querySelector('[data-tarjetas]')) {
+        initModalProcesoTarjetas(modal, triggerBtn);
+        return;
+    }
     initStepModal(modal, triggerBtn);
 }

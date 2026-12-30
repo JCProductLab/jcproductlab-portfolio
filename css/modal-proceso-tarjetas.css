@@ -1,0 +1,309 @@
+/* ============================================
+   EL PROCESO (AsDeporte) — Tarjetas y lectura
+   Todo está limitado a #modalProceso o a clases propias (.proceso-*):
+   Mi Rol, Qué Aprendí y los otros casos no cambian.
+   Lógica en js/modal-proceso-tarjetas.js.
+   ============================================ */
+
+/* Cerrado no debe recibir foco: tiene botones dentro. Espera al fade. */
+#modalProceso {
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0s 0.4s;
+}
+
+#modalProceso.active {
+    visibility: visible;
+    transition: opacity 0.4s ease;
+}
+
+#modalProceso .modal-proceso__description {
+    min-width: 0;
+    white-space: normal;
+    transition-duration: 0.2s;
+}
+
+#modalProceso [hidden] {
+    display: none;
+}
+
+#modalProceso .modal-proceso__step:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 8px;
+}
+
+/* ---- Tarjetas (mobile: apiladas) ---- */
+
+.proceso-fase__pista {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Mismo vidrio que las tarjetas "El problema" (.cs-problema__card). */
+.proceso-tarjeta {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid var(--color-glass-border);
+    border-radius: 12px;
+    background: var(--glass-bg);
+}
+
+.proceso-tarjeta__titulo {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-secondary);
+}
+
+.proceso-tarjeta__frase {
+    margin-top: 12px;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--color-secondary);
+}
+
+.proceso-tarjeta__puntos {
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+.proceso-tarjeta__puntos li {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: var(--color-text-secondary);
+}
+
+.proceso-tarjeta__puntos li + li {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--color-glass-border);
+}
+
+/* Botones de texto: tipografía y hover de .body-link (atoms.css). */
+.proceso-tarjeta__leer,
+.proceso-lectura__volver,
+.proceso-lectura__siguiente {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 8px;
+    min-height: 44px;
+    border: 0;
+    background: none;
+    text-align: left;
+    cursor: pointer;
+}
+
+.proceso-tarjeta__leer {
+    margin-top: 12px;
+    margin-bottom: -8px;
+}
+
+.proceso-tarjeta__leer i,
+.proceso-lectura__volver i,
+.proceso-lectura__siguiente i {
+    font-size: 1.125rem;
+    color: var(--color-accent);
+}
+
+.proceso-fase__flechas {
+    display: none;
+}
+
+/* ---- Lectura del texto completo ---- */
+
+.proceso-lectura__barra {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--color-glass-border);
+    background: var(--color-bg-modal);
+}
+
+.proceso-lectura__posicion {
+    flex-shrink: 0;
+    color: var(--color-text-secondary);
+}
+
+.proceso-lectura__titulo {
+    margin: 24px 0 0;
+    font-size: clamp(1.5rem, 2vw, 2rem);
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-secondary);
+    outline: none; /* recibe el foco por código, no es interactivo */
+}
+
+.proceso-lectura__texto {
+    margin-top: 24px;
+    max-width: 68ch;
+}
+
+.proceso-lectura__texto p {
+    line-height: 1.6;
+}
+
+.proceso-lectura__texto p + p {
+    margin-top: 16px;
+}
+
+.proceso-lectura__siguiente {
+    margin: 32px 0 48px;
+    padding: 12px 0 0;
+}
+
+.proceso-lectura__siguiente small {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: var(--regular);
+    color: var(--color-text-secondary);
+}
+
+/* ---- Tablet vertical: dos columnas ---- */
+@media (min-width: 700px) and (max-width: 1199.98px) and (orientation: portrait) {
+    .proceso-fase__pista {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ---- Escritorio: fila que se arrastra ---- */
+@media (min-width: 1200px) and (hover: hover) and (pointer: fine) {
+    /* Limita la fila del grid al alto del modal para que cada columna
+       tenga su propio scroll en vez de cortarse. */
+    #modalProceso .modal-proceso__grid {
+        grid-template-rows: minmax(0, 1fr);
+    }
+
+    #modalProceso .modal-proceso__steps,
+    #modalProceso .modal-proceso__detail {
+        overflow-y: auto;
+        scrollbar-width: none;
+    }
+
+    #modalProceso .modal-proceso__steps::-webkit-scrollbar,
+    #modalProceso .modal-proceso__detail::-webkit-scrollbar {
+        display: none;
+    }
+
+    #modalProceso .modal-proceso__detail {
+        gap: clamp(24px, 3.5vh, 48px);
+    }
+
+    #modalProceso .modal-proceso__description {
+        flex-shrink: 0;
+    }
+
+    /* Cuatro fases en vez de tres y un título más largo: se compacta la
+       columna para que las fases sigan a la vista. */
+    #modalProceso .modal-rol-proceso__title {
+        font-size: clamp(1.75rem, 2.2vw, 2.5rem);
+        margin-bottom: 24px;
+    }
+
+    #modalProceso .modal-proceso__intro {
+        margin-bottom: 8px;
+    }
+
+    #modalProceso .modal-proceso__steps {
+        gap: 4px;
+    }
+
+    #modalProceso .modal-proceso__step {
+        padding: clamp(4px, calc(2.4vh - 17.5px), 24px) 0;
+    }
+
+    #modalProceso .modal-proceso__step:hover .modal-proceso__title,
+    #modalProceso .modal-proceso__step:hover .modal-proceso__number {
+        color: var(--color-secondary);
+    }
+
+    .proceso-fase__pista {
+        flex-direction: row;
+        overflow-x: auto;
+        scroll-snap-type: x proximity;
+        scrollbar-width: none;
+        cursor: grab;
+    }
+
+    .proceso-fase__pista::-webkit-scrollbar {
+        display: none;
+    }
+
+    .proceso-fase__pista--arrastrando {
+        cursor: grabbing;
+        scroll-snap-type: none;
+        user-select: none;
+    }
+
+    .proceso-tarjeta {
+        flex: 0 0 min(340px, 82%);
+        padding: 24px;
+        scroll-snap-align: start;
+    }
+
+    .proceso-fase__flechas {
+        display: flex;
+        gap: 8px;
+        padding: 16px 0 8px;
+    }
+
+    .proceso-fase__flecha {
+        font-size: 1.25rem;
+        box-shadow: none;
+    }
+
+    .proceso-fase__flecha:disabled {
+        opacity: 0.35;
+        pointer-events: none;
+    }
+
+    /* El borde inferior se desvanece: señal de que el texto continúa. */
+    #modalProceso .modal-proceso__detail--leyendo {
+        -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent);
+        mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent);
+    }
+}
+
+/* Pantallas bajas: sin introducción, como ya pasa en mobile y tablet. */
+@media (min-width: 1200px) and (max-height: 860px) and (hover: hover) and (pointer: fine) {
+    #modalProceso .modal-proceso__intro {
+        display: none;
+    }
+
+    /* "Leer completo" debe verse sin hacer scroll bajo el carrusel. */
+    .proceso-tarjeta {
+        padding: 16px 20px;
+    }
+
+    .proceso-tarjeta__frase {
+        margin-top: 8px;
+    }
+
+    .proceso-tarjeta__puntos {
+        padding-top: 14px;
+    }
+
+    .proceso-tarjeta__puntos li + li {
+        margin-top: 8px;
+        padding-top: 8px;
+    }
+
+    .proceso-tarjeta__leer {
+        margin-top: 4px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #modalProceso .modal-proceso__description {
+        transition: none;
+    }
+}
