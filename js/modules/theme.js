@@ -5,7 +5,19 @@
 // Supports: manual toggle + system preference
 // ============================================
 
+// Modo claro pausado: el sitio se muestra siempre en oscuro, sin importar el
+// sistema del visitante ni una preferencia guardada antes. Para reactivarlo:
+// 1. Cambiar esta constante a true.
+// 2. Quitar la regla que oculta los botones de tema en css/variables.css.
+// 3. Volver a poner #F5F5F5 en el theme-color "light" de cada HTML.
+const LIGHT_MODE_ENABLED = false;
+
 export function initTheme() {
+    if (!LIGHT_MODE_ENABLED) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        return;
+    }
+
     const toggleBtns = document.querySelectorAll('#theme-toggle, #theme-toggle-overlay');
     const html = document.documentElement;
     const STORAGE_KEY = 'theme';

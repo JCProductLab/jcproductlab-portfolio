@@ -129,12 +129,20 @@
    --selection-bg: rgba(0, 184, 92, 0.2);
 }
 
+/* Modo claro pausado: sin botón para cambiar de tema. Quitar esta regla al
+   reactivarlo (ver LIGHT_MODE_ENABLED en js/modules/theme.js). */
+#theme-toggle,
+#theme-toggle-overlay {
+   display: none;
+}
+
 /* ============================================
    LIGHT MODE — System preference override
    ============================================ */
 
 @media (prefers-color-scheme: light) {
-   :root {
+   /* No aplica si la página ya fijó el tema oscuro (ver js/modules/theme.js) */
+   :root:not([data-theme="dark"]) {
       color-scheme: light;
 
       --color-primary: #F5F5F5;
